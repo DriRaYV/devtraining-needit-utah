@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f079ca2853b532108dd350c0a0490e8c" extends="sys_import_set_row" label="Selected 2" max_length="40" name="x_58872_needit_selected_2" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=field_2" label="field_2" max_length="40" name="u_field_2" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=4.9.9.65.00.00-5 Recursos em Trï¿½nsito de Terceiros" label="4.9.9.65.00.00-5 Recursos em Trï¿½nsito de Terceiros" max_length="75" name="u_rplcd_n_ascii_738525403" type="string"/>
+    </element>
+</database>

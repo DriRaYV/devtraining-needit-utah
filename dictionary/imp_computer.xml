@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="08402d5530243210559066cad9e252c9" extends="sys_import_set_row" label="Computer" max_length="40" name="imp_computer" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Tipo;Base Normativa;Instituições Sujeitas;Cálculo da exigibilidade;Alíquota;Período de Cálculo;Período de Movimentação;Custo Financeiro por Deficiência;Forma de Recolhimento;Remununeração do Valor Recolhido" label="Tipo;Base Normativa;Instituições Sujeitas;Cálculo da exigibilidade;Alíquota;Perí" max_length="40" name="u_rplcd_n_ascii_1787795368" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=field_2" label="field_2" max_length="40" name="u_field_2" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=4.9.9.65.00.00-5 Recursos em Trï¿½nsito de Terceiros" label="4.9.9.65.00.00-5 Recursos em Trï¿½nsito de Terceiros" max_length="40" name="u_rplcd_n_ascii_738525403" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=4.9.9.65.00.00-5 Recursos em Trï¿½nsito de Terceiros;" label="4.9.9.65.00.00-5 Recursos em Trï¿½nsito de Terceiros;" max_length="40" name="u_rplcd_n_ascii_494842354" type="string"/>
+    </element>
+</database>

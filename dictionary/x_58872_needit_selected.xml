@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="703775a4533532108dd350c0a0490ec6" extends="sys_import_set_row" label="Selected" max_length="40" name="x_58872_needit_selected" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Tipo;Base Normativa;Instituições Sujeitas;Cálculo da exigibilidade;Alíquota;Período de Cálculo;Período de Movimentação;Custo Financeiro por Deficiência;Forma de Recolhimento;Remununeração do Valor Recolhido" label="Tipo;Base Normativa;Instituições Sujeitas;Cálculo da exigibilidade;Alíquota;Perí" max_length="40" name="u_rplcd_n_ascii_1787795368" type="string"/>
+    </element>
+</database>
